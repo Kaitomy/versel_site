@@ -4,9 +4,9 @@ import React, { useState } from 'react'
 
 const SliderPage = () => {
     const images= [
-        '/images/1.jpg',
-        '/images/2.jpg',
-        '/images/3.jpg'
+        `${process.env.PUBLIC_URL}/images/1.jpg`,
+        `${process.env.PUBLIC_URL}/images/2.jpg`,
+        `${process.env.PUBLIC_URL}/images/3.jpg`
 
     ];
 
@@ -44,6 +44,13 @@ const SliderPage = () => {
                         onClick={prevImage}
                         >
                             ◀
+                        </button>
+
+                        <button
+                        className='btn btn-primary position-absolute top-50 end-0 translate-middle-y'
+                        onClick={nextImage}
+                        >
+                            ▶
                         </button>
 
                 </div>
